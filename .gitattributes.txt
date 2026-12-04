@@ -1,7 +1,3 @@
-*.cs linguist-detectable=true
-
-*.shader linguist-detectable=false
-*.shadergraph linguist-detectable=false
-*.shadersubgraph linguist-detectable=false
-*.cginc linguist-detectable=false
-*.hlsl linguist-detectable=false
+*.shader linguist-vendored
+*.shadergraph linguist-vendored
+*.mat linguist-vendored
